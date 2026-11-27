@@ -1,0 +1,30 @@
+anfrage;leitung_id;sparte;netz;betreiber;dimension;tiefe_m;schutzabstand_m;status;laenge_im_baufeld_m;min_abstand_m;hinweis
+BF-01;S-NS-01;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x150;0,7;0,5;im Baufeld;6,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-01;S-NS-03;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x35;0,6;0,5;im Baufeld;1,4;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-01;T-01;Telekom;Kupfer;TeleNet (fiktiv);A-2Y(L)2Y 50x2;0,6;0,3;im Baufeld;6,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-01;T-05;Telekom;Kupfer;TeleNet (fiktiv);A-2Y(L)2Y 20x2;0,6;0,3;im Schutzabstand;0,0;0,22;Schutzabstand unterschritten: Handschachtung, Abstand vor Ort festlegen
+BF-01;T-02;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 7x10;0,6;0,3;in der Nähe;0,0;0,41;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-01;S-MS-01;Strom;Mittelspannung;Stadtnetz Strom (fiktiv);NA2XS2Y 3x1x150;0,9;1,0;in der Nähe;0,0;2,06;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-01;G-HD-01;Gas;Hochdruck;Gasnetz Ruhr (fiktiv);St 200;1,5;4,0;in der Nähe;0,0;5,0;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-02;F-01;Fernwärme;Vorlauf;Wärme Essen (fiktiv);KMR DN 150;1,1;1,0;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;F-02;Fernwärme;Rücklauf;Wärme Essen (fiktiv);KMR DN 150;1,1;1,0;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;F-03;Fernwärme;Vorlauf;Wärme Essen (fiktiv);KMR DN 80;1,0;1,0;im Baufeld;7,5;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;F-04;Fernwärme;Rücklauf;Wärme Essen (fiktiv);KMR DN 80;1,0;1,0;im Baufeld;7,1;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;G-MD-01;Gas;Mitteldruck;Gasnetz Ruhr (fiktiv);PE 160;1,2;1,0;im Baufeld;20,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;G-ND-01;Gas;Niederdruck;Gasnetz Ruhr (fiktiv);PE 110;1,0;1,0;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;S-BEL-01;Strom;Straßenbeleuchtung;Stadtnetz Strom (fiktiv);NYY 4x10;0,6;0,5;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;S-MS-01;Strom;Mittelspannung;Stadtnetz Strom (fiktiv);NA2XS2Y 3x1x150;0,9;1,0;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;S-MS-02;Strom;Mittelspannung;Stadtnetz Strom (fiktiv);NA2XS2Y 3x1x240;0,9;1,0;im Baufeld;20,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;S-NS-01;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x150;0,7;0,5;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;S-NS-02;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x95;0,7;0,5;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;T-01;Telekom;Kupfer;TeleNet (fiktiv);A-2Y(L)2Y 50x2;0,6;0,3;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;T-02;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 7x10;0,6;0,3;im Baufeld;30,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;T-03;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 12x7;0,6;0,3;im Baufeld;20,0;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-02;G-HD-01;Gas;Hochdruck;Gasnetz Ruhr (fiktiv);St 200;1,5;4,0;im Schutzabstand;0,0;4,0;Schutzabstand unterschritten: Handschachtung, Abstand vor Ort festlegen
+BF-02;T-04;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 7x10;0,6;0,3;in der Nähe;0,0;0,6;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-03;S-NS-05;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x35;0,6;0,5;im Baufeld;1,2;0,0;Leitung liegt im Baufeld: Handschachtung, Sicherung, Einweisung durch den Betreiber
+BF-03;T-04;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 7x10;0,6;0,3;im Schutzabstand;0,0;0,3;Schutzabstand unterschritten: Handschachtung, Abstand vor Ort festlegen
+BF-03;T-03;Telekom;Glasfaser;Glasfaser Ruhr (fiktiv);Mikrorohr 12x7;0,6;0,3;in der Nähe;0,0;2,0;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-03;S-MS-02;Strom;Mittelspannung;Stadtnetz Strom (fiktiv);NA2XS2Y 3x1x240;0,9;1,0;in der Nähe;0,0;2,3;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-03;S-NS-04;Strom;Niederspannung;Stadtnetz Strom (fiktiv);NAYY 4x50;0,7;0,5;in der Nähe;0,0;4,3;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten
+BF-03;G-MD-01;Gas;Mitteldruck;Gasnetz Ruhr (fiktiv);PE 160;1,2;1,0;in der Nähe;0,0;5,0;Lage vor Ort prüfen (Suchschlitz), Abstand einhalten

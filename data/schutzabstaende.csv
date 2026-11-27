@@ -1,0 +1,11 @@
+sparte;netz;schutzabstand_m
+Strom;Niederspannung;0.5
+Strom;Straßenbeleuchtung;0.5
+Strom;Mittelspannung;1.0
+Gas;Niederdruck;1.0
+Gas;Mitteldruck;1.0
+Gas;Hochdruck;4.0
+Telekom;Kupfer;0.3
+Telekom;Glasfaser;0.3
+Fernwärme;Vorlauf;1.0
+Fernwärme;Rücklauf;1.0

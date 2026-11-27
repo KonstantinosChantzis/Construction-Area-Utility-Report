@@ -1,0 +1,4 @@
+anfrage;bezeichnung;flaeche_m2;leitungen_gemeldet;im_baufeld;im_schutzabstand;in_der_naehe;laenge_im_baufeld_m;sparten;betreiber
+BF-01;Hausanschluss-Grube Hauptstraße 12;24,0;7;3;1;3;13,4;Gas, Strom, Telekom;4
+BF-02;Baugrube Schacht Hauptstraße/Nebenstraße;600,0;16;14;1;1;344,6;Fernwärme, Gas, Strom, Telekom;5
+BF-03;Kabelgraben Nebenstraße;96,0;6;1;1;4;1,2;Gas, Strom, Telekom;3
